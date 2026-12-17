@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> 此插件已迁至 [Criogaid/pi-extensions 的 pi-todos 目录](https://github.com/Criogaid/pi-extensions/tree/main/packages/pi-todos)。后续更新、使用说明和问题反馈请前往新仓库。
+>
+> Development has moved to [pi-todos in Criogaid/pi-extensions](https://github.com/Criogaid/pi-extensions/tree/main/packages/pi-todos). Please use the new repository for updates, installation instructions and issues.
+
 # pi-todos
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
